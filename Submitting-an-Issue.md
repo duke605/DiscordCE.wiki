@@ -17,4 +17,7 @@ If you find and error that causes Minecraft to crash or something just isn't wor
 ```
 **MC Version:** <version>
 **DiscordCE Version:** <version>
+
+**Issue:**
+<issue explanation>
 ```
