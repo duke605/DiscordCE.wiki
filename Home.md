@@ -1,1 +1,1 @@
-Welcome to the DiscordCE wiki!
+[[Submitting an Issue|Submitting an Issue]]
